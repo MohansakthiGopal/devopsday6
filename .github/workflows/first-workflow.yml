@@ -7,4 +7,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Say Hello
-        run: ech "Hello DevOps! My first GitHub Actions workflow is running."
+        run: echo "Hello DevOps! My first GitHub Actions workflow is running."
